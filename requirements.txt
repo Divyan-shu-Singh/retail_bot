@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+streamlit
+langgraph
+langchain_groq
+langchain-core
+psycopg2
+langchain
+pandas
+sqlalchemy 
+psycopg2-binary
+pydantic
+requests
+mlflow
